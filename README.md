@@ -1,6 +1,6 @@
 # Shree — Data Engineer Portfolio
 
-This page3 build uses the page1 home, header, footer, theme toggle, project card style, and contact section. It adds page2's oversized SHREE hero word, moving marquee, section layouts, and embeds the interactive crypto diagram in its project card.
+This portfolio combines the home, header, footer, theme toggle, project card style, and contact section with an oversized SHREE hero word, moving marquee, section layouts, and an interactive crypto diagram inside its project card.
 
 ## Sections
 
@@ -24,7 +24,7 @@ Replace the placeholder with your access key. Web3Forms documents the key as saf
 Start the frontend:
 
 ```powershell
-cd D:\Shree\Portfolio\page3\frontend
+cd D:\Shree\Portfolio\portfolio\frontend
 yarn install
 yarn start
 ```
