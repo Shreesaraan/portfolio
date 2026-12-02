@@ -1,0 +1,11 @@
+{
+  "name": "shree-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:frontend": "yarn --cwd frontend install",
+    "start": "yarn --cwd frontend start",
+    "build": "yarn --cwd frontend build"
+  },
+  "packageManager": "yarn@1.22.22"
+}

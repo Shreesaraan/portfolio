@@ -3,6 +3,7 @@ import { Reveal, SectionHead } from "./Reveal";
 import { SmartLink } from "./SmartLink";
 import { SITE } from "@/config/site";
 import { onAnchor } from "@/lib/scroll";
+import { publicAsset } from "@/lib/publicAsset";
 
 const FACTS = [
   ["Role", SITE.role, SITE.employer],
@@ -18,7 +19,7 @@ export const About = () => (
       <div className="grid gap-12 md:grid-cols-12">
         <Reveal className="md:col-span-5 lg:col-span-4">
           <div data-testid="about-photo" className="clip-frame relative grid aspect-[4/5] place-items-center overflow-hidden border border-border bg-card">
-            <img src="/shree-portrait.png" alt="Portrait of Shree" className="absolute inset-0 h-full w-full object-cover" />
+            <img src={publicAsset("shree-portrait.png")} alt="Portrait of Shree" className="absolute inset-0 h-full w-full object-cover" />
             <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,transparent_60%,rgba(7,11,20,0.55))]" aria-hidden="true" />
           </div>
         </Reveal>

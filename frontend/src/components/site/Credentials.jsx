@@ -3,10 +3,11 @@ import { ArrowUpRight } from "lucide-react";
 import { Reveal, SectionHead } from "./Reveal";
 import { SmartLink } from "./SmartLink";
 import { SITE } from "@/config/site";
+import { publicAsset } from "@/lib/publicAsset";
 
 const CredentialBadge = () => (
   <img
-    src="/databricks-badge.png"
+    src={publicAsset("databricks-badge.png")}
     alt="Databricks Certified Data Engineer Associate badge"
     className="relative z-10 max-h-[240px] w-auto max-w-full object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.25)]"
   />

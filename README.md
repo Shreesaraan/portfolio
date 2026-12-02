@@ -21,15 +21,21 @@ notepad frontend/.env.local
 
 Replace the placeholder with your access key. Web3Forms documents the key as safe for browser-side use. For a production deployment, set `REACT_APP_WEB3FORMS_ACCESS_KEY` in the frontend build environment.
 
-Start the frontend:
+From the portfolio folder, install and start the frontend:
 
 ```powershell
-cd D:\Shree\Portfolio\portfolio\frontend
-yarn install
+cd D:\Shree\Portfolio\portfolio
+yarn install:frontend
 yarn start
 ```
 
 Open [http://localhost:3000](http://localhost:3000). Restart the frontend after adding or changing the access key.
+
+## Host on GitHub Pages
+
+The GitHub Actions workflow in `.github/workflows/pages.yml` builds and deploys the site whenever you push to `main`. It also sets the correct asset path for a repository-based Pages URL.
+
+After creating the GitHub repository and pushing this folder, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. Add a repository Actions variable named `REACT_APP_WEB3FORMS_ACCESS_KEY` with your Web3Forms access key under **Settings → Secrets and variables → Actions → Variables**. The access key is included in the public frontend build as required by Web3Forms. The first successful workflow run publishes the site.
 
 ## Edit details
 

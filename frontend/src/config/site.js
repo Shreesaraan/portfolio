@@ -13,9 +13,6 @@ export const SITE = {
     resume: "", // e.g. "/resume.pdf" (drop the file in frontend/public)
     certification: "", // Databricks credential URL
   },
-  repos: {
-    crypto: "",
-  },
 };
 
 export const NAV = [

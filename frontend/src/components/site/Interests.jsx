@@ -1,21 +1,22 @@
 import { Reveal, SectionHead } from "./Reveal";
+import { publicAsset } from "@/lib/publicAsset";
 
 const INTERESTS = [
   {
     title: "Running",
-    image: "/running.jpg",
+    image: publicAsset("running.jpg"),
     alt: "Runner following a coastal mountain road",
     detail: "Time outdoors, steady effort, one kilometre at a time.",
   },
   {
     title: "Crime novels",
-    image: "/novels.jpg",
+    image: publicAsset("novels.jpg"),
     alt: "A stack of Agatha Christie crime novels",
     detail: "Following the clues until the whole story makes sense.",
   },
   {
     title: "Anime",
-    image: "/anime.jpeg",
+    image: publicAsset("anime.jpeg"),
     alt: "Anime illustration",
     detail: "Distinctive worlds, bold art, and stories worth revisiting.",
   },

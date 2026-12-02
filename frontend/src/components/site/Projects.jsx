@@ -1,8 +1,5 @@
 import { motion } from "framer-motion";
-import { Github } from "lucide-react";
 import { Reveal, SectionHead } from "./Reveal";
-import { SmartLink } from "./SmartLink";
-import { SITE } from "@/config/site";
 import { PipelineDiagram } from "../PipelineDiagram";
 
 const PROJECTS = [
@@ -35,9 +32,6 @@ const Card = ({ p }) => (
         <ul className="mt-6 flex flex-wrap gap-2">
           {p.stack.map((s) => <li key={s} className="font-mono text-xs text-muted-foreground">#{s.replace(/\s+/g, "")}</li>)}
         </ul>
-        <SmartLink href={SITE.repos[p.key]} label={`${p.title} repository`} testId={`project-repo-${p.key}`} className="btn-ghost mt-8">
-          <Github size={16} /> View repository
-        </SmartLink>
       </div>
       <div className="relative min-w-0 md:col-span-7">
         <PipelineDiagram />
