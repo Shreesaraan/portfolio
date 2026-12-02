@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --background: 210 22% 96%;
+        --foreground: 222 40% 9%;
+        --card: 0 0% 100%;
+        --card-foreground: 222 40% 9%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222 40% 9%;
+        --primary: 201 96% 33%;
+        --primary-foreground: 0 0% 100%;
+        --teal: 174 84% 26%;
+        --secondary: 214 25% 91%;
+        --secondary-foreground: 222 40% 9%;
+        --muted: 214 25% 91%;
+        --muted-foreground: 216 16% 34%;
+        --accent: 214 25% 91%;
+        --accent-foreground: 222 40% 9%;
+        --destructive: 0 72% 45%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 215 22% 85%;
+        --border-strong: 215 18% 74%;
+        --input: 215 22% 85%;
+        --ring: 201 96% 33%;
+        --radius: 0.6rem;
+    }
+    .dark {
+        --background: 220 30% 5%;
+        --foreground: 210 30% 94%;
+        --card: 220 28% 8%;
+        --card-foreground: 210 30% 94%;
+        --popover: 220 28% 8%;
+        --popover-foreground: 210 30% 94%;
+        --primary: 195 92% 58%;
+        --primary-foreground: 220 40% 6%;
+        --teal: 170 70% 50%;
+        --secondary: 220 22% 12%;
+        --secondary-foreground: 210 30% 94%;
+        --muted: 220 22% 12%;
+        --muted-foreground: 214 16% 67%;
+        --accent: 220 22% 12%;
+        --accent-foreground: 210 30% 94%;
+        --destructive: 0 62% 50%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 220 20% 15%;
+        --border-strong: 218 16% 25%;
+        --input: 220 20% 15%;
+        --ring: 195 92% 58%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    html {
+        scroll-padding-top: 80px;
+    }
+    body {
+        @apply bg-background text-foreground;
+        margin: 0;
+        font-family: "IBM Plex Sans", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        transition: background-color 0.4s ease, color 0.4s ease;
+    }
+    ::selection {
+        background: hsl(var(--primary));
+        color: hsl(var(--primary-foreground));
+    }
+    :focus-visible {
+        outline: 2px solid hsl(var(--primary));
+        outline-offset: 3px;
+        border-radius: 4px;
+    }
+}
+
+@layer utilities {
+    .font-display {
+        font-family: "Archivo", system-ui, sans-serif;
+        font-stretch: 118%;
+        font-weight: 600;
+    }
+    .font-serif-i {
+        font-family: "Instrument Serif", Georgia, serif;
+        font-style: italic;
+        font-weight: 400;
+        font-stretch: 100%;
+        letter-spacing: -0.01em;
+    }
+    .font-mono {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+    }
+    .bg-grid {
+        background-image:
+            linear-gradient(hsl(var(--foreground) / 0.05) 1px, transparent 1px),
+            linear-gradient(90deg, hsl(var(--foreground) / 0.05) 1px, transparent 1px);
+        background-size: 72px 72px;
+        mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 80%);
+        -webkit-mask-image: radial-gradient(ellipse 80% 70% at 60% 40%, #000 30%, transparent 80%);
+    }
+    .grain::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 60;
+        opacity: 0.05;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .placeholder-link {
+        opacity: 0.85;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}

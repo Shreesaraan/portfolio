@@ -1,0 +1,17 @@
+{
+  "project_title": "Shree | Data Engineer Portfolio",
+  "theme": "dark editorial engineering",
+  "source_mix": {
+    "page1": ["home hero", "header", "footer", "theme toggle", "crypto project card", "contact section"],
+    "page2": ["SHREE background word", "About layout", "Skills layout", "Experience layout", "Credentials layout", "interactive crypto diagram embedded in the project card"],
+    "preserved": ["moving data marquee"]
+  },
+  "sections": ["Home", "About", "Skills", "Experience", "Credentials", "Projects with embedded diagram", "Interests", "Contact"],
+  "content_rules": [
+    "Use Shree as the public name throughout the website and metadata.",
+    "Show only the crypto market streaming pipeline as a project.",
+    "Keep Gold and Databricks SQL marked as planned.",
+    "Use editable placeholders for details that have not been supplied.",
+    "Do not invent contact details, dates, metrics, or project completion claims."
+  ]
+}
