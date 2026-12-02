@@ -1,4 +1,6 @@
-# Shree — Data Engineer Portfolio
+# coingecko_crypto
+
+## Shree — Data Engineer Portfolio
 
 This portfolio combines the home, header, footer, theme toggle, project card style, and contact section with an oversized SHREE hero word, moving marquee, section layouts, and an interactive crypto diagram inside its project card.
 
