@@ -4,7 +4,7 @@ const GROUPS = [
   { title: "Programming & Query Languages", items: ["Python", "SQL", "PySpark"] },
   { title: "Big Data & Distributed Processing", items: ["Apache Spark", "PySpark", "Hadoop", "Spark SQL", "Delta Lake"] },
   { title: "Cloud & Data Platforms", items: ["Microsoft Azure", "Azure Data Factory", "Azure Data Lake Storage Gen2", "Azure Databricks", "Unity Catalog"] },
-  { title: "Data Ingestion & Streaming", items: ["Apache Kafka", "REST API Integration", "Batch Processing", "Stream Processing", "Event-driven Ingestion"] },
+  // { title: "Data Ingestion & Streaming", items: ["Apache Kafka", "REST API Integration", "Batch Processing", "Stream Processing", "Event-driven Ingestion"] },
   { title: "Data Engineering Concepts", items: ["Medallion Architecture", "ETL / ELT Pipelines", "Delta Lake MERGE", "Incremental Data Loading", "Data Modeling", "Schema Evolution"] },
   { title: "DevOps & Pipeline Reliability", items: ["Git & GitHub", "CI/CD", "Pipeline Monitoring", "Data Quality & Validation", "Workflow Orchestration"] },
 ];
