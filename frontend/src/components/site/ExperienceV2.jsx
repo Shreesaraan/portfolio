@@ -23,6 +23,21 @@ const RESPONSIBILITIES = [
   },
 ];
 
+const INTERNSHIP_CONTRIBUTIONS = [
+  {
+    title: "Reporting Automation",
+    description: "Automated reporting workflows using SQL and Python to improve KPI visibility.",
+  },
+  {
+    title: "WIP Analysis",
+    description: "Analyzed manufacturing Work-in-Progress stages to identify unusual patterns and potential process anomalies.",
+  },
+  {
+    title: "Audit Analytics",
+    description: "Supported audit investigations through data analysis and anomaly identification.",
+  },
+];
+
 export const Experience = () => (
   <section id="experience" data-testid="experience-section" className="section">
     <div className="container-x">
@@ -56,32 +71,30 @@ export const Experience = () => (
       </article>
 
       <article aria-label="Hyundai Motor India experience" className="mt-12 grid gap-10 border-t border-border pt-10 md:grid-cols-12">
-        <div className="md:col-span-8">
-          <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.2em]">Key Contributions</h3>
-          <ol className="mt-5 space-y-6">
-            <li className="leading-relaxed">
-              <strong className="font-display text-lg">01. Reporting Automation</strong>
-              <p className="mt-2 text-muted-foreground">Automated reporting workflows using SQL and Python to improve KPI visibility.</p>
-            </li>
-            <li className="leading-relaxed">
-              <strong className="font-display text-lg">02. WIP Analysis</strong>
-              <p className="mt-2 text-muted-foreground">Analyzed manufacturing Work-in-Progress stages to identify unusual patterns and potential process anomalies.</p>
-            </li>
-            <li className="leading-relaxed">
-              <strong className="font-display text-lg">03. Audit Analytics</strong>
-              <p className="mt-2 text-muted-foreground">Supported audit investigations through data analysis and anomaly identification.</p>
-            </li>
-          </ol>
-        </div>
         <Reveal className="md:col-span-4">
           <div>
             <p className="font-display text-xl font-bold uppercase">Data Analyst Intern</p>
             <p className="mt-1 text-[hsl(var(--primary))]">Hyundai Motor India</p>
             <p className="mt-2 font-mono text-xs uppercase tracking-widest text-muted-foreground">March 2024 - August 2024</p>
-            <h3 className="mt-6 font-display text-lg font-bold">Manufacturing Analytics &amp; Reporting Automation</h3>
+            <p className="mt-6 font-display text-lg font-bold">Manufacturing Analytics &amp; Reporting Automation</p>
             <p className="mt-3 leading-relaxed text-muted-foreground">Worked on manufacturing analytics and audit-related activities, using SQL and Python to automate reporting and analyze Work-in-Progress (WIP) stages.</p>
+            <h3 className="mt-8 font-mono text-xs font-semibold uppercase tracking-[0.2em]">Technology Stack</h3>
+            <p className="mt-3 leading-relaxed text-muted-foreground">Python · SQL · SQLite<br />Matplotlib · Microsoft Excel</p>
           </div>
         </Reveal>
+        <ol className="border-t border-border md:col-span-8">
+          {INTERNSHIP_CONTRIBUTIONS.map((item, i) => (
+            <li key={item.title} data-testid={`internship-item-${i + 1}`} className="border-b border-border">
+              <Reveal className="grid gap-4 py-6 sm:grid-cols-12 sm:items-start">
+                <span className="font-mono text-xs text-[hsl(var(--primary))] sm:col-span-1">0{i + 1}</span>
+                <div className="sm:col-span-11">
+                  <h3 className="font-display text-xl font-bold">{item.title}</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{item.description}</p>
+                </div>
+              </Reveal>
+            </li>
+          ))}
+        </ol>
       </article>
     </div>
   </section>
