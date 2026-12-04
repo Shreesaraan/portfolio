@@ -38,7 +38,7 @@ export const Credentials = () => (
               </div>
               <div>
                 <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">Issued</dt>
-                <dd className="mt-2">November 2026</dd>
+                <dd className="mt-2">December 2026</dd>
               </div>
             </dl>
             <SmartLink href={SITE.links.certification} label="Credential verification" testId="credential-verify-link" className="btn-primary mt-8">View credential <ArrowUpRight size={16} /></SmartLink>
