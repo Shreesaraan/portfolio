@@ -11,7 +11,7 @@ export const SITE = {
     linkedin: "https://linkedin.com/in/shreesaraan-devarajan",
     email: "shreesaraandevarajan@gmail.com",
     resume: "", // e.g. "/resume.pdf" (drop the file in frontend/public)
-    certification: "", // Databricks credential URL
+    certification: "https://credentials.databricks.com/7ac3f868-17b6-4072-83ed-e677d996e40a#acc.LhBns5Rq",
   },
 };
 
