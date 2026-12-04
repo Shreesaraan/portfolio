@@ -5,7 +5,7 @@ export const SITE = {
   location: "India",
   role: "Associate Software Engineer",
   employer: "Accenture",
-  experienceDates: "", // e.g. "2024 — Present"
+  experienceDates: "2024 — Present",
   links: {
     github: "https://github.com/Shreesaraan",
     linkedin: "https://linkedin.com/in/shreesaraan-devarajan",
