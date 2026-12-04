@@ -67,8 +67,8 @@ export const Hero = () => {
           </h1>
           <Fade delay={0.8}>
             <p className="mt-8 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              {SITE.role} at {SITE.employer}, growing into data engineering. I work hands-on with Python, SQL,
-              Spark and Azure Data Factory — and automate the RunOps work that keeps data platforms healthy.
+              Data Engineer working with Python, SQL, Apache Spark and Azure. At Accenture, I build automation
+              for data pipeline operations, focusing on reliability, monitoring and automated recovery.
             </p>
           </Fade>
           <Fade delay={0.95} className="mt-10 flex flex-wrap items-center gap-3">
