@@ -10,7 +10,7 @@ import { About } from "@/components/site/AboutV2";
 import { Skills } from "@/components/site/SkillsV2";
 import { Experience } from "@/components/site/ExperienceV2";
 import { Credentials } from "@/components/site/Credentials";
-import { Projects } from "@/components/site/Projects";
+// import { Projects } from "@/components/site/Projects";
 import { Interests } from "@/components/site/Interests";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
@@ -43,7 +43,7 @@ function App() {
         <Skills />
         <Experience />
         <Credentials />
-        <Projects />
+        {/* <Projects /> */}
         <Interests />
         <Contact />
       </main>

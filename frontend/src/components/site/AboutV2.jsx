@@ -1,8 +1,7 @@
-import { ArrowRight, FileDown } from "lucide-react";
+import { FileDown } from "lucide-react";
 import { Reveal, SectionHead } from "./Reveal";
 import { SmartLink } from "./SmartLink";
 import { SITE } from "@/config/site";
-import { onAnchor } from "@/lib/scroll";
 import { publicAsset } from "@/lib/publicAsset";
 
 const FACTS = [
@@ -39,7 +38,7 @@ export const About = () => (
               ))}
             </dl>
             <div className="mt-10 flex flex-wrap gap-3">
-              <a href="#projects" onClick={onAnchor("projects")} data-testid="about-project-cta" className="btn-primary">See featured project <ArrowRight className="h-4 w-4" /></a>
+              {/* <a href="#projects" onClick={onAnchor("projects")} data-testid="about-project-cta" className="btn-primary">See featured project <ArrowRight className="h-4 w-4" /></a> */}
               <SmartLink href={SITE.links.resume} label="Resume" download testId="about-resume-cta" className="btn-ghost"><FileDown size={16} /> Download resume</SmartLink>
             </div>
           </Reveal>

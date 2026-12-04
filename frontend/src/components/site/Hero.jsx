@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowDownRight, FileDown, MessageSquare } from "lucide-react";
+import { FileDown, MessageSquare } from "lucide-react";
 import { EASE } from "./Reveal";
 import { HeroPortrait } from "./HeroPortrait";
 import { SmartLink } from "./SmartLink";
@@ -72,10 +72,10 @@ export const Hero = () => {
             </p>
           </Fade>
           <Fade delay={0.95} className="mt-10 flex flex-wrap items-center gap-3">
-            <a href="#projects" onClick={onAnchor("projects")} data-testid="hero-view-projects-button" className="btn-primary group">
+            {/* <a href="#projects" onClick={onAnchor("projects")} data-testid="hero-view-projects-button" className="btn-primary group">
               View projects
               <ArrowDownRight size={18} className="transition-transform duration-300 group-hover:rotate-[-45deg]" />
-            </a>
+            </a> */}
             <SmartLink href={SITE.links.resume} label="Resume" download testId="hero-resume-button" className="btn-ghost">
               <FileDown size={16} /> Download resume
             </SmartLink>

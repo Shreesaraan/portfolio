@@ -1,11 +1,12 @@
 import { Reveal, SectionHead } from "./Reveal";
 
 const GROUPS = [
-  { title: "Languages & Query", items: ["Python", "SQL", "HiveQL"] },
-  { title: "Distributed Processing", items: ["Apache Spark", "PySpark", "Hadoop"] },
-  { title: "Cloud & Lakehouse", items: ["Databricks", "Azure Data Factory", "ADLS Gen2"] },
-  { title: "Streaming & Ingestion", items: ["Apache Kafka", "REST API ingestion", "Event-triggered loads"] },
-  { title: "Patterns & Operations", items: ["Medallion architecture", "Upserts", "Audit tables", "RunOps automation"] },
+  { title: "Programming & Query Languages", items: ["Python", "SQL", "PySpark"] },
+  { title: "Big Data & Distributed Processing", items: ["Apache Spark", "PySpark", "Hadoop", "Spark SQL", "Delta Lake"] },
+  { title: "Cloud & Data Platforms", items: ["Microsoft Azure", "Azure Data Factory", "Azure Data Lake Storage Gen2", "Azure Databricks", "Unity Catalog"] },
+  { title: "Data Ingestion & Streaming", items: ["Apache Kafka", "REST API Integration", "Batch Processing", "Stream Processing", "Event-driven Ingestion"] },
+  { title: "Data Engineering Concepts", items: ["Medallion Architecture", "ETL / ELT Pipelines", "Delta Lake MERGE", "Incremental Data Loading", "Data Modeling", "Schema Evolution"] },
+  { title: "DevOps & Pipeline Reliability", items: ["Git & GitHub", "CI/CD", "Pipeline Monitoring", "Data Quality & Validation", "Workflow Orchestration"] },
 ];
 
 export const Skills = () => (
@@ -14,7 +15,7 @@ export const Skills = () => (
       <SectionHead index="02" kicker="Skills" title="The toolkit." />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
         {GROUPS.map((group, i) => (
-          <Reveal key={group.title} delay={i * 0.05} className={`${i === 0 || i === 1 ? "lg:col-span-3" : "lg:col-span-2"} h-full`}>
+          <Reveal key={group.title} delay={i * 0.05} className="h-full lg:col-span-2">
             <article data-testid={`skills-category-${i + 1}`} className="bento h-full rounded-3xl border border-border bg-card p-7 transition-[border-color,transform] duration-500 hover:-translate-y-1 hover:border-[hsl(var(--primary)/0.5)]">
               <div className="flex items-baseline justify-between">
                 <h3 className="font-display text-xl font-bold">{group.title}</h3>
