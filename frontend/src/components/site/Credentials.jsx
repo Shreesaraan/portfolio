@@ -9,7 +9,7 @@ const CredentialBadge = () => (
   <img
     src={publicAsset("databricks-badge.png")}
     alt="Databricks Certified Data Engineer Associate badge"
-    className="relative z-10 max-h-[240px] w-auto max-w-full object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.25)]"
+    className="relative z-10 max-h-[300px] w-auto max-w-full object-contain drop-shadow-[0_18px_28px_rgba(0,0,0,0.25)]"
   />
 );
 
