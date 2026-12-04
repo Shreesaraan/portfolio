@@ -5,16 +5,16 @@ import { SITE } from "@/config/site";
 import { publicAsset } from "@/lib/publicAsset";
 
 const FACTS = [
-  ["Role", SITE.role, SITE.employer],
-  ["Focus", "Scalable data pipelines", "Batch and streaming"],
-  ["Credential", "Databricks Data Engineer Associate", "Associate certification"],
-  ["Location", SITE.location, "India"],
+  ["CURRENT ROLE", "Associate Software Engineer · Accenture"],
+  ["TECHNICAL FOCUS", "Data Engineering · Cloud · Distributed Processing"],
+  ["CERTIFICATION", "Databricks Certified Data Engineer Associate"],
+  ["CORE STACK", "Python · SQL · Spark · Azure"],
 ];
 
 export const About = () => (
   <section id="about" data-testid="about-section" className="section">
     <div className="container-x">
-      <SectionHead index="01" kicker="About" title={<>Data engineer,<br />pipeline builder.</>} />
+      <SectionHead index="01" kicker="About" title={<>From raw data to<br />reliable insights.</>} />
       <div className="grid gap-12 md:grid-cols-12">
         <Reveal className="md:col-span-5 lg:col-span-4">
           <div data-testid="about-photo" className="clip-frame relative grid aspect-[4/5] place-items-center overflow-hidden border border-border bg-card">
@@ -24,8 +24,9 @@ export const About = () => (
         </Reveal>
         <div className="md:col-span-7 lg:col-span-7 lg:col-start-6">
           <Reveal>
-            <p className="font-display text-2xl font-semibold leading-snug md:text-3xl">I'm Shree, a Data Engineer focused on building scalable pipelines that move data reliably from source to analytics.</p>
-            <p className="mt-6 text-base text-muted-foreground md:text-lg">My professional experience includes data platform and RunOps automation at Accenture. My featured portfolio project streams crypto market data from the CoinGecko API through Kafka into a Bronze and Silver Delta Lake on Azure Data Lake Storage Gen2.</p>
+            <p className="font-display text-2xl font-semibold leading-snug md:text-3xl">I'm Shree, an Associate Software Engineer at Accenture working in the data engineering ecosystem.</p>
+            <p className="mt-6 text-base text-muted-foreground md:text-lg">I build Python-based automation for data platform operations and work with Azure Data Factory, Spark and Databricks.</p>
+            <p className="mt-6 text-base text-muted-foreground md:text-lg">I enjoy solving problems at the intersection of data processing, distributed systems and cloud engineering.</p>
           </Reveal>
           <Reveal delay={0.1}>
             <dl className="mt-10 grid border-t border-border sm:grid-cols-2">
@@ -33,7 +34,7 @@ export const About = () => (
                 <div key={label} className="border-b border-border py-5 sm:pr-6">
                   <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-muted-foreground">{label}</dt>
                   <dd className="mt-2">{value}</dd>
-                  <dd className="mt-1 text-sm text-muted-foreground">{note}</dd>
+                  {note && <dd className="mt-1 text-sm text-muted-foreground">{note}</dd>}
                 </div>
               ))}
             </dl>
